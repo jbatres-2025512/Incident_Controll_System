@@ -1,0 +1,1 @@
+export type incidentState = "Open" | "In Progress" | "Done"
